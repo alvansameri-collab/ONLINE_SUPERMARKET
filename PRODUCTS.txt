@@ -1,0 +1,31 @@
+product_id,product_name,category,price,stock,suppliers_id
+1,Rice 5kg,Food,12.50,100,1
+2,Wheat Flour 2kg,Food,4.50,80,2
+3,Cooking Oil 1L,Food,3.99,120,3
+4,Sugar 1kg,Food,2.20,90,4
+5,Salt 1kg,Food,1.50,150,5
+6,Fresh Milk 1L,Drinks,1.80,70,6
+7,Orange Juice 1L,Drinks,2.50,60,7
+8,Mineral Water 1.5L,Drinks,1.00,200,8
+9,Coffee 250g,Drinks,5.99,45,9
+10,Green Tea 100g,Drinks,3.50,55,10
+11,White Bread,Bakery,1.50,50,11
+12,Chocolate Cake,Bakery,8.99,20,12
+13,Croissants Pack,Bakery,4.25,35,13
+14,Biscuits 500g,Bakery,3.20,65,14
+15,Shampoo 400ml,Personal Care,5.50,40,15
+16,Toothpaste 100ml,Personal Care,2.75,75,16
+17,Body Lotion 250ml,Personal Care,6.99,30,17
+18,Hand Soap,Personal Care,1.99,100,18
+19,Laundry Detergent 2kg,Household,9.50,40,19
+20,Dishwashing Liquid 500ml,Household,2.99,60,20
+21,Toilet Paper Pack,Household,4.50,85,21
+22,Cleaning Spray,Household,3.75,50,22
+23,Electric Kettle,Electronics,24.99,15,23
+24,Headphones,Electronics,19.99,25,24
+25,USB Cable,Electronics,5.99,40,25
+26,Wireless Mouse,Electronics,14.50,20,26
+27,Keyboard,Electronics,22.00,18,27
+28,LED Bulb,Electronics,3.50,100,28
+29,Power Bank,Electronics,29.99,12,29
+30,Phone Charger,Electronics,12.99,30,30

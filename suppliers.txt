@@ -1,0 +1,31 @@
+suppliers_id,suppliers_name,contact_name,phone,country
+1,Fresh Foods Ltd,James Mwangi,+254700100001,Kenya
+2,Global Grain Traders,Amina Hassan,+255700100002,Tanzania
+3,Golden Oil Suppliers,Kwame Mensah,+233200100003,Ghana
+4,East Africa Sugar Co,Abebe Bekele,+251900100004,Ethiopia
+5,Cape Food Distributors,Thabo Nkosi,+271200100005,South Africa
+6,Dairy Fresh GmbH,Anna Muller,+493010000006,Germany
+7,Citrus Valley Foods,Maria Garcia,+349100000007,Spain
+8,Pure Water Supplies,John Smith,+441610000008,United Kingdom
+9,Coffee World Traders,Lucas Silva,+551100000009,Brazil
+10,Tea Garden Imports,Priya Patel,+912210000010,India
+11,City Bakery Wholesale,Oliver Brown,+141600000011,Canada
+12,Sweet Treats Distribution,Sofia Rossi,+390600000012,Italy
+13,European Pastry Supply,Pierre Martin,+331400000013,France
+14,Biscuit House Ltd,Emily Wilson,+612900000014,Australia
+15,CarePlus Products,Chen Wei,+861000000015,China
+16,Smile Dental Supplies,Yuki Tanaka,+813000000016,Japan
+17,Beauty Essentials Co,Minji Kim,+822000000017,South Korea
+18,Clean Hands Wholesale,Nur Aisyah,+603000000018,Malaysia
+19,HomeCare Distributors,Ahmed Ali,+971400000019,UAE
+20,Sparkle Cleaning Supplies,Fatima Khan,+923000000020,Pakistan
+21,Household Basics Ltd,Daniel Lee,+656000000021,Singapore
+22,Bright Home Products,Isabella Santos,+639000000022,Philippines
+23,KitchenTech Wholesale,Michael Johnson,+120200000023,USA
+24,AudioPlus Distributors,David Thompson,+612800000024,Australia
+25,CableLink Supplies,Ethan Clark,+442000000025,United Kingdom
+26,TechPoint Trading,Elena Petrova,+749500000026,Russia
+27,OfficeTech Wholesale,Carlos Lopez,+525500000027,Mexico
+28,Lighting Solutions Ltd,Liam O Connor,+353100000028,Ireland
+29,PowerSource Electronics,Noah Schneider,+414400000029,Switzerland
+30,Mobile Accessories Hub,Mia Taylor,+642100000030,New Zealand

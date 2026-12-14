@@ -1,0 +1,11 @@
+order_id,ORDER_DATE,TOTAL_amount,o_status,customer_id
+1,2026-03-01,150.50,delivered,1
+2,2026-03-02,89.99,paid,2
+3,2026-03-03,245.75,processing,3
+4,2026-03-04,65.00,pending,4
+5,2026-03-05,320.40,delivered,5
+6,2026-03-06,110.25,paid,6
+7,2026-03-07,475.00,processing,7
+8,2026-03-08,55.90,pending,8
+9,2026-03-09,199.99,delivered,9
+10,2026-03-10,280.50,paid,10

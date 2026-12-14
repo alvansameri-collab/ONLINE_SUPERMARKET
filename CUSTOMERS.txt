@@ -1,0 +1,11 @@
+customer_id,first_name,last_name,email,phone_number,registration_date,county
+1,John,Kamau,john.kamau@gmail.com,+254712345678,2026-01-10,Kenya,
+2,Emily,Johnson,emily.johnson@gmail.com, +12025550101,2026-01-12,USA,
+3,Aarav,Sharma,aarav.sharma@gmail.com,+919876543210,2026-01-15,India,
+4,Chinwe,Okafor,chinwe.okafor@gmail.com,+2348031234567,2026-01-18,Nigeria,
+5,Carlos,Rodriguez,carlos.rodriguez@gmail.com,+34612345678,2026-01-20,Spain,
+6,Yuki,Tanaka,yuki.tanaka@gmail.com,+819012345678,2026-02-01,Japan,
+7,Amara,Nkosi,amara.nkosi@gmail.com,+27821234567,2026-02-05,South Africa,
+8,Lucas,Silva,lucas.silva@gmail.com,+5511991234567,2026-02-10,Brazil,
+9,Sophie,Muller,sophie.muller@gmail.com,+4915123456789,2026-02-15,Germany,
+10,Fatima,Hassan,fatima.hassan@gmail.com,+971501234567,2026-02-20,UAE
